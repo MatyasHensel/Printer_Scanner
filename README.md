@@ -4,4 +4,5 @@ Python needs to be installed, some printers, mostly when the printer language se
 
 To start download the whole folder and run setup with python
 Then run main.py
+Data will be saved to printers.xlms, which rewrites every run.
 Thats it.
